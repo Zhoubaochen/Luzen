@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Luzen</string>
+    <string name="app_slogan">不必想好，开口就好</string>
+    <string name="hint_text">点一下麦克风开始说话，说完再点一下结束。所有识别在本机完成。</string>
+    <string name="status_checking">检查离线引擎…</string>
+    <string name="tap_to_start">点击开始听写</string>
+    <string name="tap_to_stop">正在听写 · 点击结束</string>
+    <string name="copy">复制</string>
+    <string name="share">分享</string>
+    <string name="clear">清空</string>
+    <string name="history">历史</string>
+    <string name="settings">设置</string>
+    <string name="models">离线模型</string>
+    <string name="download">下载</string>
+    <string name="delete">删除</string>
+    <string name="back">返回</string>
+    <string name="export">导出</string>
+    <string name="clear_all">清空</string>
+    <string name="empty_history">还没有听写记录\n按下麦克风，说出第一句话</string>
+    <string name="import_model">从本地导入模型文件（.tar.bz2）</string>
+    <string name="privacy_note">Luzen 不做云端识别：没有账号、没有上传、没有字数限制。\n唯一可能联网的地方是“下载模型”，装好后可以完全断网使用。\n模型来自 k2-fsa/sherpa-onnx 官方发布页，采用 Apache-2.0 许可。</string>
+</resources>

@@ -1,0 +1,26 @@
+# Gradle / Android build output
+build/
+.gradle/
+app/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+captures/
+.cxx/
+local.properties
+
+# IDE
+.idea/
+*.iml
+*.hprof
+.DS_Store
+
+# Signing material — never commit these
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# OS noise
+Thumbs.db
